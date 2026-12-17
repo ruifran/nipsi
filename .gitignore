@@ -1,0 +1,5 @@
+daten/
+__pycache__/
+.DS_Store
+# persönliche Arbeitsnotizen, nicht öffentlich
+PROJEKT.md

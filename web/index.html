@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Insel</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Insel">
+<meta name="theme-color" content="#14262d">
+<link rel="apple-touch-icon" href="/icon.png"><link rel="icon" href="/icon.png">
+<link rel="manifest" href="/app.webmanifest">
+<link rel="stylesheet" href="/stil.css">
+</head>
+<body>
+<canvas id="welt" aria-label="Die Insel von der Seite gesehen"></canvas>
+
+<header id="kopf" hidden>
+  <strong id="name"></strong>
+  <span id="zeit"></span>
+  <span id="tun"></span>
+</header>
+
+<button id="folgen" hidden>Zum Wesen</button>
+<div id="lupe"><button id="zrein" title="Näher heranschauen (+)" aria-label="Näher heranschauen">+</button><button id="zraus" title="Weiter weg (-), ganze Insel mit 0" aria-label="Weiter weg">−</button></div>
+
+<nav id="leiste" hidden aria-label="Kontakt und Einblick">
+  <button data-senden="ruf">Rufen</button>
+  <button data-senden="zettel">Zettel</button>
+  <button data-senden="geschenk">Etwas schenken</button>
+  <i></i>
+  <button data-blatt="tagebuch">Tagebuch</button>
+  <button data-blatt="innen">Innenleben</button>
+  <button data-blatt="post">Post <b id="neu" hidden></b></button>
+  <button data-blatt="einst">Einstellungen</button>
+</nav>
+
+<form id="senden" hidden>
+  <label for="sendetext" id="sendetitel"></label>
+  <div><input id="sendetext" maxlength="400" autocomplete="off"><button>Los</button><button type="button" id="abbruch">Abbrechen</button></div>
+</form>
+
+<aside id="blatt" hidden><button id="zu" aria-label="Schliessen">×</button><div id="inhalt"></div></aside>
+<div id="meldung" role="status" hidden></div>
+
+<form id="geburt" hidden>
+  <h1>Eine leere Insel</h1>
+  <p>Bestimme, wer hier lebt. Aussehen, Vorlieben und alles Weitere ergeben sich von selbst.</p>
+  <div id="zuege"></div>
+  <button type="button" id="wuerfeln">Würfeln</button>
+  <label>Name <small>(leer lassen, dann gibt es sich selbst einen)</small><input id="g-name" maxlength="24" autocomplete="off"></label>
+  <label>Noch etwas zu seinem Charakter <small>(freiwillig)</small><textarea id="g-text" maxlength="400" rows="2" placeholder="Fürchtet Möwen. Sammelt alles Runde."></textarea></label>
+  <label class="zeile">Farbe <input type="color" id="g-farbe" value="#4aa39b"></label>
+  <button class="haupt">Ei hinlegen</button>
+</form>
+<script src="/woerter.js"></script>
+<script src="/sprache.js"></script>
+<script src="/welt.js"></script>
+<script src="/bedienung.js"></script>
+</body>
+</html>
